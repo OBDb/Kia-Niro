@@ -4,6 +4,11 @@ test_cases:
     NIRO_LIGHTS_CODE: 0
   response: |-
     778100B62BC100F2600
+    778210000000000AAAA
+- expected_values:
+    NIRO_LIGHTS_CODE: 0
+  response: |-
+    778100B62BC100F2600
     778210000200000AAAA
 - expected_values:
     NIRO_LIGHTS_CODE: 13
@@ -25,3 +30,8 @@ test_cases:
   response: |-
     778100B62BC100F2600
     7782100F0200000AAAA
+- expected_values:
+    NIRO_LIGHTS_CODE: 15
+  response: |-
+    778100B62BC100F2600
+    7782100F0240000AAAA

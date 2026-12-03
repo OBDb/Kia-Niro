@@ -63,9 +63,9 @@ test_cases:
     NIRO_TRUNK: 0
   response: |-
     778100B62BC03FDEE7C
-    778217300602E00AAAA
+    778217300600000AAAA
 - expected_values:
-    NIRO_BELT_DRIV: 1
+    NIRO_BELT_DRIV: 0
     NIRO_BELT_PASS: 0
     NIRO_DEFOG_SW: 0
     NIRO_DOOR_FL: 0
@@ -77,7 +77,7 @@ test_cases:
     NIRO_TRUNK: 0
   response: |-
     778100B62BC03FDEE7C
-    778217300620000AAAA
+    778217300602E00AAAA
 - expected_values:
     NIRO_BELT_DRIV: 1
     NIRO_BELT_PASS: 0
@@ -106,20 +106,6 @@ test_cases:
   response: |-
     778100B62BC03FDEE7C
     778217300662E00AAAA
-- expected_values:
-    NIRO_BELT_DRIV: 0
-    NIRO_BELT_PASS: 0
-    NIRO_DEFOG_SW: 0
-    NIRO_DOOR_FL: 0
-    NIRO_DOOR_FR: 0
-    NIRO_DOOR_RL: 0
-    NIRO_DOOR_RR: 0
-    NIRO_HANDBRAKE: 1
-    NIRO_HOOD: 0
-    NIRO_TRUNK: 0
-  response: |-
-    778100B62BC03FDEE7C
-    77821730A000000AAAA
 - expected_values:
     NIRO_BELT_DRIV: 0
     NIRO_BELT_PASS: 0

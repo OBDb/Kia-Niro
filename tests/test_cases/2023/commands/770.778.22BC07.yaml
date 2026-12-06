@@ -3,5 +3,10 @@ test_cases:
 - expected_values:
     NIRO_DEFOG_LIGHT: 0
   response: |-
+    778100B62BC07384010
+    77821C200000840AAAA
+- expected_values:
+    NIRO_DEFOG_LIGHT: 0
+  response: |-
     778100B62BC07384050
     778210200000840AAAA

@@ -4,6 +4,11 @@ test_cases:
     NIRO_HAZARD_SW: 0
   response: |-
     778100B62BC050F1320
+    778210000000000AAAA
+- expected_values:
+    NIRO_HAZARD_SW: 0
+  response: |-
+    778100B62BC050F1320
     778210200000000AAAA
 - expected_values:
     NIRO_HAZARD_SW: 0

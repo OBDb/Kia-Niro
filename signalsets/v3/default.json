@@ -3,6 +3,7 @@
     { "hdr": "7A0", "type": "bodyControl" },
     { "hdr": "7E0", "type": "engine" },
     { "hdr": "7E1", "type": "transmission" },
+    { "hdr": "7E2", "type": "hybridControl" },
     { "hdr": "7E3", "type": "motor" },
     { "hdr": "7E4", "type": "battery" },
     { "hdr": "7E5", "type": "charger" },
@@ -514,6 +515,10 @@
     {"id": "NIRO_GDI_IT_B3", "path": "Engine", "fmt": {"bix": 384, "len": 16, "blsb": true, "max": 6553.5, "div": 10, "unit": "milliseconds" }, "name": "Gasoline direct injection time bank b, 3"},
     {"id": "NIRO_GDI_IT_B4", "path": "Engine", "fmt": {"bix": 400, "len": 16, "blsb": true, "max": 6553.5, "div": 10, "unit": "milliseconds" }, "name": "Gasoline direct injection time bank b, 4"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "E006"}, "freq": 1,
+  "signals": [
+    {"id": "NIRO_FUEL_RAIL_LOW_P", "path": "Fuel", "fmt": {"bix": 352, "len": 16, "blsb": true, "max": 6553, "div": 10, "unit": "kilopascal" }, "name": "Fuel rail low pressure"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "E00A"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2021, 2022], "from": 2026 },
   "signals": [
     {"id": "NIRO_KNOCK_RETARD_1", "path": "Engine", "fmt": {"bix": 96,  "len": 8, "max": 25, "min": -25, "div": 5, "sign": true, "unit": "degrees" }, "name": "Knock retard, cylinder 1"},
@@ -549,6 +554,10 @@
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "E011"}, "freq": 5, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2025 },
   "signals": [
     {"id": "NIRO_CALC_OIL_T", "path": "Engine", "fmt": {"bix": 304, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Calculated oil temperature", "suggestedMetric": "engineOilTemperature"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "E013"}, "freq": 0.25,
+  "signals": [
+    {"id": "NIRO_BRAKE_BOOSTER_P", "path": "Control", "fmt": {"bix": 48, "len": 16, "blsb": true, "max": 1310, "min": -1310, "div": 25, "sign": true, "unit": "unknown" }, "name": "Brake booster pressure"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "E014"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2025 },
   "signals": [
@@ -756,6 +765,11 @@
     {"id": "NIRO_AUXILIARY_BAT",        "path": "Battery", "fmt": {"bix": 168, "len": 16, "max": 65535,             "unit": "amps"    }, "name": "Auxiliary battery current"},
     {"id": "NIRO_AUXILIARY_BAT_ST_CHG", "path": "Battery", "fmt": {"bix": 184, "len": 8,  "max": 255,               "unit": "percent" }, "name": "Auxiliary battery state of charge"}
   ]},
+{ "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"22": "E003"}, "freq": 1,
+  "signals": [
+    {"id": "NIRO_CLU_FLUID_P",       "path": "Transmission", "fmt": {"bix": 288, "len": 16, "blsb": true, "max": 64, "mul": 64, "div": 65535, "unit": "bars" }, "name": "Clutch fluid pressure"},
+    {"id": "NIRO_ENG_CLU_P_COMMAND", "path": "Transmission", "fmt": {"bix": 328, "len": 16, "blsb": true, "max": 16, "mul": 16, "div": 65535, "unit": "bars" }, "name": "Engine clutch pressure command"}
+  ]},
 { "hdr": "7E2", "rax": "7EA", "cmd": {"22": "E004"}, "freq": 1, "dbgfilter": { "to": 2022, "from": 2026 },
   "signals": [
     {"id": "NIRO_VPWR_V3", "path": "Battery", "fmt": {"bix": 152, "len": 8, "max": 25.5, "div": 10, "unit": "volts" }, "name": "12v battery charge"}
@@ -789,6 +803,19 @@
     {"id": "NIRO_MOTOR_T",                 "path": "Engine", "fmt": {"bix": 200, "len": 16, "blsb": true, "max": 327.67, "min": -327.68,            "div": 100,   "sign": true, "unit": "celsius"      }, "name": "Motor temperature"},
     {"id": "NIRO_INVERTER_T",              "path": "Engine", "fmt": {"bix": 216, "len": 16, "blsb": true, "max": 327.67, "min": -327.68,            "div": 100,   "sign": true, "unit": "celsius"      }, "name": "Inverter temperature"},
     {"id": "NIRO_HEAT_SINK_T",             "path": "Engine", "fmt": {"bix": 448, "len": 16, "blsb": true, "max": 327.67, "min": -327.68,            "div": 100,   "sign": true, "unit": "celsius"      }, "name": "Heat sink temperature"}
+  ]},
+{ "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"22": "E002"}, "freq": 5,
+  "signals": [
+    {"id": "NIRO_ACT_DRIVE_MOTOR_SPD", "path": "Movement", "fmt": {"bix": 32,  "len": 16, "blsb": true, "max": 32767, "min": -32768,             "sign": true, "unit": "rpm"          }, "name": "Actual drive motor speed"},
+    {"id": "NIRO_DRIVE_MOTOR_TQ",      "path": "Engine",   "fmt": {"bix": 48,  "len": 16, "blsb": true, "max": 3276,  "min": -3276,  "div": 10,  "sign": true, "unit": "newtonMeters" }, "name": "Drive motor torque reference"},
+    {"id": "NIRO_DRIVE_MOTOR_TQ_ACT",  "path": "Engine",   "fmt": {"bix": 64,  "len": 16, "blsb": true, "max": 3276,  "min": -3276,  "div": 10,  "sign": true, "unit": "newtonMeters" }, "name": "Drive motor torque, actual"},
+    {"id": "NIRO_DRIVE_MOTOR_T",       "path": "Engine",   "fmt": {"bix": 96,  "len": 16, "blsb": true, "max": 327,   "min": -327,   "div": 100, "sign": true, "unit": "celsius"      }, "name": "Drive motor temperature"},
+    {"id": "NIRO_HEAT_SINK_T_7E3",     "path": "Engine",   "fmt": {"bix": 344, "len": 16, "blsb": true, "max": 3276,  "min": -3276,  "div": 10,  "sign": true, "unit": "celsius"      }, "name": "Heat sink temperature"}
+  ]},
+{ "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"22": "E003"}, "freq": 5,
+  "signals": [
+    {"id": "NIRO_HSG_T", "path": "Engine", "fmt": {"bix": 96,  "len": 16, "blsb": true, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "celsius" }, "name": "Hybrid starter generator temperature"},
+    {"id": "NIRO_GCU_T", "path": "Engine", "fmt": {"bix": 112, "len": 16, "blsb": true, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "celsius" }, "name": "Generator controller temperature"}
   ]},
 { "hdr": "7E3", "rax": "7EB", "cmd": {"22": "E009"}, "freq": 1, "filter": { "from": 2022 }, "dbgfilter": { "to": 2022, "from": 2026 },
   "signals": [

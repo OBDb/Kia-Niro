@@ -1,4 +1,4 @@
-command_id: 770.778.22BC10|fc=1
+command_id: 770.778.22BC10|fc=1,f=2022-;-2015
 test_cases:
 - expected_values:
     NIRO_LIGHTS_CODE: 0

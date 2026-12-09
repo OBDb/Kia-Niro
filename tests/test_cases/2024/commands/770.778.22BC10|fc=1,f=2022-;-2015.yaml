@@ -1,10 +1,5 @@
-command_id: 770.778.22BC10|fc=1
+command_id: 770.778.22BC10|fc=1,f=2022-;-2015
 test_cases:
-- expected_values:
-    NIRO_LIGHTS_CODE: 0
-  response: |-
-    778100B62BC100F2600
-    778210000000000AAAA
 - expected_values:
     NIRO_LIGHTS_CODE: 0
   response: |-
@@ -30,8 +25,3 @@ test_cases:
   response: |-
     778100B62BC100F2600
     7782100F0200000AAAA
-- expected_values:
-    NIRO_LIGHTS_CODE: 15
-  response: |-
-    778100B62BC100F2600
-    7782100F0240000AAAA

@@ -1,0 +1,9 @@
+command_id: 7E0.7E8.22E013
+test_cases:
+- expected_values:
+    NIRO_BRAKE_BOOSTER_P: 0
+  response: |-
+    7E8101762E013000000
+    7E8210000000000E710
+    7E822000000000000E7
+    7E823100000AAAAAAAA

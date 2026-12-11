@@ -2,6 +2,30 @@ command_id: 7C6.7CE.22B002
 test_cases:
 - expected_values:
     NIRO_CLUSTER_VOLTAGE: 10.70312
+    NIRO_FLI_VOL: 22
+  response: |-
+    7CE100A62B002C00000
+    7CE21002C8900000000
+- expected_values:
+    NIRO_CLUSTER_VOLTAGE: 11.71875
+    NIRO_FLI_VOL: 22
+  response: |-
+    7CE100A62B002C00000
+    7CE21002C9600000000
+- expected_values:
+    NIRO_CLUSTER_VOLTAGE: 12.65625
+    NIRO_FLI_VOL: 22
+  response: |-
+    7CE100A62B002C00000
+    7CE21002CA200000000
+- expected_values:
+    NIRO_CLUSTER_VOLTAGE: 13.67188
+    NIRO_FLI_VOL: 22
+  response: |-
+    7CE100A62B002C00000
+    7CE21002CAF00000000
+- expected_values:
+    NIRO_CLUSTER_VOLTAGE: 10.70312
     NIRO_FLI_VOL: 23
   response: |-
     7CE100A62B002C00000

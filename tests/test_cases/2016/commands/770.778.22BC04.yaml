@@ -29,6 +29,16 @@ test_cases:
     NIRO_LOCK_FR: 1
   response: |-
     778100B62BC04B33FF4
+    77821EA0C000002AAAA
+- expected_values:
+    NIRO_BELT_RL: 0
+    NIRO_BELT_RM: 0
+    NIRO_BELT_RR: 0
+    NIRO_GEAR_R: 0
+    NIRO_LOCK_FL: 1
+    NIRO_LOCK_FR: 1
+  response: |-
+    778100B62BC04B33FF4
     77821EA0C000042AAAA
 - expected_values:
     NIRO_BELT_RL: 0

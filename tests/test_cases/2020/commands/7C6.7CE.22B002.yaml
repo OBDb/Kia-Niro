@@ -27,6 +27,11 @@ test_cases:
     22 00 00 00 00 00 00 00 "
 - expected_values:
     NIRO_CLUSTER_VOLTAGE: 14.21875
+    NIRO_ODO_KM: 151129
+  response: "22B002\n7CE 10 0F 62 B0 02 E0 00 00 \n7CE 21 00 FF B6 02 4E 59 00 \n7CE
+    22 00 00 00 00 00 00 00 "
+- expected_values:
+    NIRO_CLUSTER_VOLTAGE: 14.21875
     NIRO_ODO_KM: 150233
   response: |-
     22B002

@@ -15,3 +15,8 @@ test_cases:
   response: |-
     7A8100B62B00804010C
     7A8210000001000AAAA
+- expected_values:
+    NIRO_BRAKE_SW: 0
+  response: |-
+    7A8100B62B00804010C
+    7A8210000800000AAAA

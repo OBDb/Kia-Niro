@@ -12,6 +12,11 @@ test_cases:
     LOAD_ABS: 0
   response: |-
     7E80441430000
+    7E803410D5F
+- expected_values:
+    LOAD_ABS: 0
+  response: |-
+    7E80441430000
     7E80341112C
 - expected_values:
     LOAD_ABS: 0
@@ -39,15 +44,27 @@ test_cases:
     7E80441430000
     7E80641010007E500
 - expected_values:
+    LOAD_ABS: 0
+  response: |-
+    7E80441430000
+    7E80641010007E500
+    7E804410C0000
+- expected_values:
     LOAD_ABS: 21.17647
   response: |-
     7E80441430036
     7E803414516
 - expected_values:
-    LOAD_ABS: 58.82353
+    LOAD_ABS: 58.03922
   response: |-
-    7E80441430096
-    7E803412F4F
+    7E80441430094
+    7E804410C1E98
+- expected_values:
+    LOAD_ABS: 60
+  response: |-
+    7E80441430099
+    7E80641010007E500
+    7E803411303
 - expected_values:
     LOAD_ABS: 60.39216
   response: |-
@@ -75,10 +92,10 @@ test_cases:
     7E804414300A3
     7E804410C3180
 - expected_values:
-    LOAD_ABS: 67.84314
+    LOAD_ABS: 68.62745
   response: |-
-    7E804414300AD
-    7E80441100CA5
+    7E804414300AF
+    7E804410C339C
 - expected_values:
     LOAD_ABS: 81.96078
   response: |-

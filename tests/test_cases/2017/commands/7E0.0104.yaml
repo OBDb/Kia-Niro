@@ -39,15 +39,26 @@ test_cases:
     7E803410400
     7E80641010007E500
 - expected_values:
+    LOAD_PCT: 0
+  response: |-
+    7E803410400
+    7E80641010007E500
+    7E803410D00
+- expected_values:
+    LOAD_PCT: 35.29412
+  response: |-
+    7E80341045A
+    7E803412F57
+- expected_values:
     LOAD_PCT: 52.94118
   response: |-
     7E803410487
     7E804411005EF
 - expected_values:
-    LOAD_PCT: 56.47059
+    LOAD_PCT: 54.11765
   response: |-
-    7E803410490
-    7E804410C2BDC
+    7E80341048A
+    7E804410C2668
 - expected_values:
     LOAD_PCT: 57.64706
   response: '7E803410493'
@@ -62,11 +73,6 @@ test_cases:
     7E803410494
     7E80641010007E500
     7E80441030400
-- expected_values:
-    LOAD_PCT: 59.60784
-  response: |-
-    7E803410498
-    7E803410EA4
 - expected_values:
     LOAD_PCT: 69.41176
   response: |-

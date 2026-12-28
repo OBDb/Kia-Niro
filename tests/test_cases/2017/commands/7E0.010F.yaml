@@ -1,0 +1,20 @@
+command_id: 7E0.010F
+test_cases:
+- expected_values:
+    IAT: 30
+  response: |-
+    7E803410F46
+    7E803414516
+- expected_values:
+    IAT: 31
+  response: |-
+    7E803410F47
+    7E80441100000
+- expected_values:
+    IAT: 37
+  response: 7E803410F4D
+- expected_values:
+    IAT: 38
+  response: |-
+    7E803410F4E
+    7E8044110014F

@@ -1,0 +1,63 @@
+command_id: 7E0.0144
+test_cases:
+- expected_values:
+    EQ_RAT: 1.03027
+  response: |-
+    7E803412F71
+    7E804414483E0
+- expected_values:
+    EQ_RAT: 1
+  response: '7E80441448000'
+- expected_values:
+    EQ_RAT: 1
+  response: |-
+    7E80441448000
+    7E803410570
+- expected_values:
+    EQ_RAT: 1
+  response: |-
+    7E80441448000
+    7E803410E8C
+- expected_values:
+    EQ_RAT: 1
+  response: |-
+    7E80441448000
+    7E80341112C
+- expected_values:
+    EQ_RAT: 1
+  response: |-
+    7E80441448000
+    7E80441030000
+- expected_values:
+    EQ_RAT: 1
+  response: |-
+    7E80441448000
+    7E804410C1E10
+- expected_values:
+    EQ_RAT: 1
+  response: |-
+    7E80441448000
+    7E80441100000
+- expected_values:
+    EQ_RAT: 1
+  response: |-
+    7E80441448000
+    7E80641010007E500
+- expected_values:
+    EQ_RAT: 1.03027
+  response: 7E804414483E0
+- expected_values:
+    EQ_RAT: 1.03027
+  response: |-
+    7E804414483E0
+    7E803410400
+- expected_values:
+    EQ_RAT: 1.03027
+  response: |-
+    7E804414483E0
+    7E8044110014F
+- expected_values:
+    EQ_RAT: 1.03027
+  response: |-
+    7E804414483E0
+    7E80641010007E500

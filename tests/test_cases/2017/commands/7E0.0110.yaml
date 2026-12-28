@@ -1,0 +1,53 @@
+command_id: 7E0.0110
+test_cases:
+- expected_values:
+    MAF: 3.35
+  response: |-
+    7E804410C0000
+    7E8044110014F
+- expected_values:
+    MAF: 0
+  response: '7E80441100000'
+- expected_values:
+    MAF: 0
+  response: |-
+    7E80441100000
+    7E803410400
+- expected_values:
+    MAF: 0
+  response: |-
+    7E80441100000
+    7E80341112C
+- expected_values:
+    MAF: 0
+  response: |-
+    7E80441100000
+    7E803414516
+- expected_values:
+    MAF: 0
+  response: |-
+    7E80441100000
+    7E80441030000
+- expected_values:
+    MAF: 0
+  response: |-
+    7E80441100000
+    7E804410C0000
+- expected_values:
+    MAF: 2.09
+  response: |-
+    7E804411000D1
+    7E804410C0000
+- expected_values:
+    MAF: 2.9
+  response: '7E80441100122'
+- expected_values:
+    MAF: 2.9
+  response: |-
+    7E80441100122
+    7E80441100122
+- expected_values:
+    MAF: 15.22
+  response: |-
+    7E804411005F2
+    7E803410EC2

@@ -26,6 +26,12 @@ test_cases:
     7CE21002EAF00000000
 - expected_values:
     NIRO_CLUSTER_VOLTAGE: 10.70312
+    NIRO_FLI_VOL: 24
+  response: |-
+    7CE100A62B002C00000
+    7CE2100308900000000
+- expected_values:
+    NIRO_CLUSTER_VOLTAGE: 10.70312
     NIRO_FLI_VOL: 40
   response: |-
     7CE100A62B002C00000

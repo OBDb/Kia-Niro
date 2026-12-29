@@ -52,11 +52,11 @@ test_cases:
     7E80641010007E500
     7E803411303
 - expected_values:
-    MAF: 3.46
+    MAF: 4.54
   response: |-
-    7E8044110015A
+    7E80441100191
     7E80641010007E500
-    7E804410C0000
+    7E804411001C6
 - expected_values:
     MAF: 4.03
   response: |-

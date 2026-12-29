@@ -1,38 +1,49 @@
 command_id: 7E0.0106
 test_cases:
 - expected_values:
+    SHRTFT1: -10.9375
+  response: |-
+    7E803410672
+    7E803410416
+- expected_values:
+    SHRTFT1: -10.15625
+  response: |-
+    7E803410673
+    7E804410C1664
+- expected_values:
     SHRTFT1: -7.03125
   response: |-
     7E803410677
-    7E803412F58
+    7E80441030200
+- expected_values:
+    SHRTFT1: -4.6875
+  response: |-
+    7E80341067A
+    7E804411009C6
 - expected_values:
     SHRTFT1: -3.90625
   response: 7E80341067B
-- expected_values:
-    SHRTFT1: -3.90625
-  response: |-
-    7E80341067B
-    7E8034104A2
-- expected_values:
-    SHRTFT1: -3.90625
-  response: |-
-    7E80341067B
-    7E80441100780
 - expected_values:
     SHRTFT1: -2.34375
   response: |-
     7E80341067D
     7E80341112C
 - expected_values:
+    SHRTFT1: -2.34375
+  response: |-
+    7E80341067D
+    7E80641010007E500
+    7E804410C2250
+- expected_values:
     SHRTFT1: -1.5625
   response: |-
     7E80341067E
-    7E80441030200
+    7E803410D50
 - expected_values:
-    SHRTFT1: 0
+    SHRTFT1: -0.78125
   response: |-
-    7E803410680
-    7E803410400
+    7E80341067F
+    7E80441100A3F
 - expected_values:
     SHRTFT1: 0
   response: |-
@@ -53,11 +64,6 @@ test_cases:
   response: |-
     7E803410680
     7E80441030000
-- expected_values:
-    SHRTFT1: 0
-  response: |-
-    7E803410680
-    7E8044110014F
 - expected_values:
     SHRTFT1: 0
   response: |-
@@ -87,6 +93,12 @@ test_cases:
     7E803410680
     7E80641010007E500
     7E80441030000
+- expected_values:
+    SHRTFT1: 0
+  response: |-
+    7E803410680
+    7E80641010007E500
+    7E80441100127
 - expected_values:
     SHRTFT1: 0.78125
   response: |-

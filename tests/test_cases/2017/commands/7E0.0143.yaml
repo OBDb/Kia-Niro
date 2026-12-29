@@ -2,6 +2,11 @@ command_id: 7E0.0143
 test_cases:
 - expected_values:
     LOAD_ABS: 0
+  response: |-
+    7E803410582
+    7E80441430000
+- expected_values:
+    LOAD_ABS: 0
   response: '7E80441430000'
 - expected_values:
     LOAD_ABS: 0
@@ -17,17 +22,7 @@ test_cases:
     LOAD_ABS: 0
   response: |-
     7E80441430000
-    7E80341112C
-- expected_values:
-    LOAD_ABS: 0
-  response: |-
-    7E80441430000
     7E803412F71
-- expected_values:
-    LOAD_ABS: 0
-  response: |-
-    7E80441430000
-    7E803414516
 - expected_values:
     LOAD_ABS: 0
   response: |-
@@ -53,7 +48,13 @@ test_cases:
   response: |-
     7E80441430000
     7E80641010007E500
-    7E80341112C
+    7E803410400
+- expected_values:
+    LOAD_ABS: 0
+  response: |-
+    7E80441430000
+    7E80641010007E500
+    7E803410584
 - expected_values:
     LOAD_ABS: 0
   response: |-
@@ -66,6 +67,12 @@ test_cases:
     7E80441430000
     7E80641010007E500
     7E80441100177
+- expected_values:
+    LOAD_ABS: 31.37255
+  response: |-
+    7E80441430050
+    7E80641010007E500
+    7E80441030200
 - expected_values:
     LOAD_ABS: 45.4902
   response: |-
@@ -84,12 +91,6 @@ test_cases:
     7E80641010007E500
     7E803411303
 - expected_values:
-    LOAD_ABS: 60.39216
-  response: |-
-    7E8044143009A
-    7E80641010007E500
-    7E80441030200
-- expected_values:
     LOAD_ABS: 60.78431
   response: 7E8044143009B
 - expected_values:
@@ -104,10 +105,10 @@ test_cases:
     7E80641010007E500
     7E804410C3094
 - expected_values:
-    LOAD_ABS: 68.62745
+    LOAD_ABS: 73.33333
   response: |-
-    7E804414300AF
-    7E804410C339C
+    7E804414300BB
+    7E804410C3A54
 - expected_values:
     LOAD_ABS: 81.96078
   response: |-

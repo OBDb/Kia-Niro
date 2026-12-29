@@ -29,6 +29,17 @@ test_cases:
     7E80441100000
     7E80441030000
 - expected_values:
+    MAF: 2.1
+  response: |-
+    7E804411000D2
+    7E803412F51
+- expected_values:
+    MAF: 2.23
+  response: |-
+    7E804411000DF
+    7E80641010007E500
+    7E80341112C
+- expected_values:
     MAF: 2.55
   response: |-
     7E804411000FF
@@ -39,6 +50,12 @@ test_cases:
     7E8044110011A
     7E80641010007E500
     7E803412F41
+- expected_values:
+    MAF: 2.91
+  response: |-
+    7E80441100123
+    7E80641010007E500
+    7E80441100123
 - expected_values:
     MAF: 2.93
   response: |-
@@ -52,21 +69,27 @@ test_cases:
     7E80641010007E500
     7E803411303
 - expected_values:
+    MAF: 3.68
+  response: |-
+    7E80441100170
+    7E803410E6F
+- expected_values:
     MAF: 4.54
   response: |-
     7E80441100191
     7E80641010007E500
     7E804411001C6
 - expected_values:
-    MAF: 4.03
-  response: |-
-    7E80441100193
-    7E803412F58
-- expected_values:
     MAF: 7.49
   response: |-
     7E804411002ED
     7E80641010007E500
+- expected_values:
+    MAF: 14.85
+  response: |-
+    7E804411005CD
+    7E80641010007E500
+    7E803410582
 - expected_values:
     MAF: 15.65
   response: |-
@@ -77,11 +100,6 @@ test_cases:
   response: |-
     7E804411007B3
     7E80641010007E500
-- expected_values:
-    MAF: 19.96
-  response: |-
-    7E804411007CC
-    7E803412F5F
 - expected_values:
     MAF: 20.45
   response: |-

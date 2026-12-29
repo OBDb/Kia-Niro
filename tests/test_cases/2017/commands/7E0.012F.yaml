@@ -6,6 +6,11 @@ test_cases:
     7E803412F0D
     7E803410D3E
 - expected_values:
+    FLI: 7.84314
+  response: |-
+    7E803412F14
+    7E80341112C
+- expected_values:
     FLI: 8.23529
   response: |-
     7E803412F15
@@ -16,25 +21,57 @@ test_cases:
     7E803412F1C
     7E803414550
 - expected_values:
+    FLI: 11.76471
+  response: |-
+    7E803412F1E
+    7E80441030200
+- expected_values:
     FLI: 12.54902
   response: |-
     7E803412F20
     7E80441100C76
 - expected_values:
-    FLI: 16.07843
+    FLI: 13.72549
   response: |-
-    7E803412F29
+    7E803412F23
     7E804410C0000
 - expected_values:
-    FLI: 18.82353
+    FLI: 16.86275
   response: |-
-    7E803412F30
-    7E80341112C
+    7E803412F2B
+    7E803410D3F
+- expected_values:
+    FLI: 17.64706
+  response: 7E803412F2D
+- expected_values:
+    FLI: 21.96078
+  response: |-
+    7E803412F38
+    7E80641010007E500
+    7E804410C1C44
+- expected_values:
+    FLI: 22.7451
+  response: |-
+    7E803412F3A
+    7E80641010007E500
+    7E803410E51
+- expected_values:
+    FLI: 24.70588
+  response: |-
+    7E803412F3F
+    7E80641010007E500
 - expected_values:
     FLI: 25.4902
   response: |-
     7E803412F41
-    7E803410E7F
+    7E80641010007E500
+    7E80441100121
+- expected_values:
+    FLI: 25.88235
+  response: |-
+    7E803412F42
+    7E80641010007E500
+    7E80341048F
 - expected_values:
     FLI: 26.66667
   response: |-
@@ -47,12 +84,6 @@ test_cases:
     7E803412F44
     7E80641010007E500
     7E804410C2A54
-- expected_values:
-    FLI: 26.66667
-  response: |-
-    7E803412F44
-    7E80641010007E500
-    7E80441100177
 - expected_values:
     FLI: 27.45098
   response: |-
@@ -71,9 +102,6 @@ test_cases:
     7E803412F4B
     7E80641010007E500
     7E804411000D2
-- expected_values:
-    FLI: 32.15686
-  response: 7E803412F52
 - expected_values:
     FLI: 35.29412
   response: |-

@@ -96,13 +96,13 @@ test_cases:
     SHRTFT1: 1.5625
   response: |-
     7E803410682
+    7E80441100E7E
+- expected_values:
+    SHRTFT1: 1.5625
+  response: |-
+    7E803410682
     7E80641010007E500
     7E803411153
-- expected_values:
-    SHRTFT1: 2.34375
-  response: |-
-    7E803410683
-    7E80441100E6D
 - expected_values:
     SHRTFT1: 4.6875
   response: |-

@@ -32,7 +32,7 @@ test_cases:
     VSS: 0
   response: |-
     7E803410D00
-    7E8044110011A
+    7E80441100000
 - expected_values:
     VSS: 0
   response: |-

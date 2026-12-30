@@ -62,12 +62,9 @@ test_cases:
     7E80641010007E500
     7E8034104A2
 - expected_values:
-    VSS: 36
-  response: 7E803410D24
-- expected_values:
-    VSS: 43
+    VSS: 42
   response: |-
-    7E803410D2B
+    7E803410D2A
     7E80641010007E500
     7E803411303
 - expected_values:
@@ -77,10 +74,19 @@ test_cases:
     7E80641010007E500
     7E80441030400
 - expected_values:
+    VSS: 66
+  response: 7E803410D42
+- expected_values:
     VSS: 73
   response: |-
     7E803410D49
     7E8044110012F
+- expected_values:
+    VSS: 93
+  response: |-
+    7E803410D5D
+    7E80641010007E500
+    7E803410EB1
 - expected_values:
     VSS: 95
   response: |-

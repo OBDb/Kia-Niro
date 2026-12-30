@@ -1,15 +1,15 @@
 command_id: 7E0.0106
 test_cases:
 - expected_values:
+    SHRTFT1: -23.4375
+  response: |-
+    7E803410662
+    7E803410D07
+- expected_values:
     SHRTFT1: -14.0625
   response: |-
     7E80341066E
     7E80341112A
-- expected_values:
-    SHRTFT1: -10.9375
-  response: |-
-    7E803410672
-    7E803410416
 - expected_values:
     SHRTFT1: -10.15625
   response: |-
@@ -54,7 +54,7 @@ test_cases:
     SHRTFT1: 0
   response: |-
     7E803410680
-    7E803410D1F
+    7E80341048F
 - expected_values:
     SHRTFT1: 0
   response: |-
@@ -121,6 +121,11 @@ test_cases:
     7E803410682
     7E80641010007E500
     7E803411153
+- expected_values:
+    SHRTFT1: 3.125
+  response: |-
+    7E803410684
+    7E80641010007E500
 - expected_values:
     SHRTFT1: 4.6875
   response: |-

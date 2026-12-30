@@ -12,7 +12,7 @@ test_cases:
     CLR_DIST: 65535
   response: |-
     7E8044131FFFF
-    7E80341056F
+    7E80341054F
 - expected_values:
     CLR_DIST: 65535
   response: |-
@@ -42,7 +42,7 @@ test_cases:
     CLR_DIST: 65535
   response: |-
     7E8044131FFFF
-    7E804410C2D14
+    7E804410C2EB4
 - expected_values:
     CLR_DIST: 65535
   response: |-
@@ -52,7 +52,7 @@ test_cases:
     CLR_DIST: 65535
   response: |-
     7E8044131FFFF
-    7E80441100A0F
+    7E8044110013F
 - expected_values:
     CLR_DIST: 65535
   response: |-
@@ -74,13 +74,13 @@ test_cases:
   response: |-
     7E8044131FFFF
     7E80641010007E500
-    7E803410494
+    7E803410400
 - expected_values:
     CLR_DIST: 65535
   response: |-
     7E8044131FFFF
     7E80641010007E500
-    7E8034104A2
+    7E803410EBA
 - expected_values:
     CLR_DIST: 65535
   response: |-

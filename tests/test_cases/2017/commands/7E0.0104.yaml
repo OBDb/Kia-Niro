@@ -54,7 +54,7 @@ test_cases:
   response: |-
     7E803410400
     7E80641010007E500
-    7E80341112C
+    7E803412F1F
 - expected_values:
     LOAD_PCT: 0
   response: |-

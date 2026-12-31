@@ -11,6 +11,12 @@ test_cases:
     7E80341066E
     7E80341112A
 - expected_values:
+    SHRTFT1: -11.71875
+  response: |-
+    7E803410671
+    7E80641010007E500
+    7E80341112B
+- expected_values:
     SHRTFT1: -10.15625
   response: |-
     7E803410673
@@ -145,4 +151,4 @@ test_cases:
     SHRTFT1: 9.375
   response: |-
     7E80341068C
-    7E80341453A
+    7E803410D4D

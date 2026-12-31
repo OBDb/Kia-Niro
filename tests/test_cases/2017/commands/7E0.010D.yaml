@@ -56,6 +56,11 @@ test_cases:
     7E803410D01
     7E80441210000
 - expected_values:
+    VSS: 13
+  response: |-
+    7E803410D0D
+    7E804411006CF
+- expected_values:
     VSS: 22
   response: |-
     7E803410D16
@@ -73,11 +78,6 @@ test_cases:
     7E803410D2E
     7E80641010007E500
     7E80441030400
-- expected_values:
-    VSS: 53
-  response: |-
-    7E803410D35
-    7E8044110013F
 - expected_values:
     VSS: 66
   response: 7E803410D42

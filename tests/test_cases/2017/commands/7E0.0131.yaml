@@ -2,6 +2,24 @@ command_id: 7E0.0131
 test_cases:
 - expected_values:
     CLR_DIST: 65535
+  response: |-
+    7E803410D19
+    7E8044131FFFF
+    7E80441030000
+- expected_values:
+    CLR_DIST: 65535
+  response: |-
+    7E80341112C
+    7E8044131FFFF
+    7E804411000EA
+- expected_values:
+    CLR_DIST: 65535
+  response: |-
+    7E804410C14D0
+    7E8044131FFFF
+    7E80441100488
+- expected_values:
+    CLR_DIST: 65535
   response: 7E8044131FFFF
 - expected_values:
     CLR_DIST: 65535
@@ -12,7 +30,7 @@ test_cases:
     CLR_DIST: 65535
   response: |-
     7E8044131FFFF
-    7E80341054F
+    7E80341048F
 - expected_values:
     CLR_DIST: 65535
   response: |-
@@ -52,7 +70,7 @@ test_cases:
     CLR_DIST: 65535
   response: |-
     7E8044131FFFF
-    7E8044110013F
+    7E8044110012F
 - expected_values:
     CLR_DIST: 65535
   response: |-
@@ -64,6 +82,11 @@ test_cases:
     7E8044131FFFF
     7E8044131FFFF
     7E803410400
+- expected_values:
+    CLR_DIST: 65535
+  response: |-
+    7E8044131FFFF
+    7E8064100BE3FA813
 - expected_values:
     CLR_DIST: 65535
   response: |-

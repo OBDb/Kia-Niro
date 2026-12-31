@@ -50,12 +50,17 @@ test_cases:
     SHRTFT1: -1.5625
   response: |-
     7E80341067E
-    7E803414546
+    7E803414541
 - expected_values:
     SHRTFT1: -0.78125
   response: |-
     7E80341067F
     7E80441100A3F
+- expected_values:
+    SHRTFT1: -0.78125
+  response: |-
+    7E80341067F
+    7E80641010007E500
 - expected_values:
     SHRTFT1: 0
   response: |-
@@ -71,11 +76,6 @@ test_cases:
   response: |-
     7E803410680
     7E80441030000
-- expected_values:
-    SHRTFT1: 0
-  response: |-
-    7E803410680
-    7E80641010007E500
 - expected_values:
     SHRTFT1: 0
   response: |-
@@ -146,7 +146,7 @@ test_cases:
     SHRTFT1: 10.9375
   response: |-
     7E80341068E
-    7E803411143
+    7E80341112A
 - expected_values:
     SHRTFT1: 12.5
   response: |-

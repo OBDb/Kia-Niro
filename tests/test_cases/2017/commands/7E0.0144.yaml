@@ -60,11 +60,6 @@ test_cases:
     EQ_RAT: 1
   response: |-
     7E80441448000
-    7E803412F78
-- expected_values:
-    EQ_RAT: 1
-  response: |-
-    7E80441448000
     7E80441030000
 - expected_values:
     EQ_RAT: 1
@@ -120,6 +115,11 @@ test_cases:
   response: |-
     7E804414483E0
     7E803410400
+- expected_values:
+    EQ_RAT: 1.03027
+  response: |-
+    7E804414483E0
+    7E803412F95
 - expected_values:
     EQ_RAT: 1.03027
   response: |-

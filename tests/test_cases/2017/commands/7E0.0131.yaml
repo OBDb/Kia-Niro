@@ -40,7 +40,7 @@ test_cases:
     CLR_DIST: 65535
   response: |-
     7E8044131FFFF
-    7E803412F65
+    7E803412F77
 - expected_values:
     CLR_DIST: 65535
   response: |-

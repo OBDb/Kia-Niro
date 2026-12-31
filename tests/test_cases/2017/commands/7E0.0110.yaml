@@ -40,11 +40,6 @@ test_cases:
     7E80641010007E500
     7E803410D00
 - expected_values:
-    MAF: 2.1
-  response: |-
-    7E804411000D2
-    7E803412F51
-- expected_values:
     MAF: 2.43
   response: |-
     7E804411000F3
@@ -53,13 +48,13 @@ test_cases:
     MAF: 2.53
   response: |-
     7E804411000FD
-    7E804411000FD
-- expected_values:
-    MAF: 2.53
-  response: |-
-    7E804411000FD
     7E80641010007E500
     7E803412F1E
+- expected_values:
+    MAF: 2.54
+  response: |-
+    7E804411000FE
+    7E804410C0000
 - expected_values:
     MAF: 2.55
   response: |-
@@ -121,6 +116,11 @@ test_cases:
     7E804411005CF
     7E80641010007E500
     7E804410C1F00
+- expected_values:
+    MAF: 15.07
+  response: |-
+    7E804411005E3
+    7E803412F78
 - expected_values:
     MAF: 17.33
   response: |-

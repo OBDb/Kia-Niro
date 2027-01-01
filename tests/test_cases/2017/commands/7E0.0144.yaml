@@ -88,6 +88,12 @@ test_cases:
   response: |-
     7E80441448000
     7E80641010007E500
+    7E803410EC6
+- expected_values:
+    EQ_RAT: 1
+  response: |-
+    7E80441448000
+    7E80641010007E500
     7E80441030200
 - expected_values:
     EQ_RAT: 1
